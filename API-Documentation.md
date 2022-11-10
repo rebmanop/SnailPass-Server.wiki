@@ -1,4 +1,3 @@
-Welcome to the SnailPass-REST-API wiki!
 
 All requests with required token authentication can return error messages like:
   * **Code:** 400 BAD REQUEST <br />
