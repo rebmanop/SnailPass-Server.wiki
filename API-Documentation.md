@@ -344,7 +344,7 @@ All requests with required token authentication can return error messages like:
 
   **Required:**
  
-   `"x-access-token": "[string]"` - token recieved after login procedure, user with that token has to be an admin
+   `"x-access-token": "[string]"` - token recieved after login procedure
 
 * **Success Response:**
 
