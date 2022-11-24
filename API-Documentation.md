@@ -7,6 +7,12 @@ All requests with required token authentication can return error messages like:
    
   * **Code:** 401 UNAUTHORIZED <br />
      **Content:** `{ "message": "Token is invalid" }`
+    
+    OR
+  
+  * **Code:** 401 UNAUTHORIZED <br />
+     **Content:** `{'message': 'Token already expired'}`
+
      
  All admin only requests can return error messages like:
  
