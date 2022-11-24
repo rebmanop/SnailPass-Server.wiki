@@ -285,9 +285,9 @@ All requests with required token authentication can return error messages like:
     **Content:** `{ "message": "You dont have access rights to delete this record" }`
     
     
-**Get all records**
+**Get user records**
 --
- Returns json with all records stored in database (authentication token and admin rights required)
+ Returns with json with records of a user (authentication token required)
 
 * **URL**
 
@@ -306,16 +306,21 @@ All requests with required token authentication can return error messages like:
 * **Success Response:**
 
   * **Code:** 200 OK <br />
-    **Content:** `{ {
-        "id": "1",
-        "name": "Google",
-        "login": "rebmanop@email.com",
-        "encrypted_password": "jlkjfadasldjq",
-        "user_id": "2d536854-e9d8-471e-b55f-230bc92bfc19",
+    **Content:** `[
+    {
+        "id": "25221759-ecxd-4957-8dbx-9135b31f37s6",
+        "name": "Netflix",
+        "login": "drakon@gmail.com",
+        "encrypted_password": "cvlzjlkajdfa",
+        "user_id": "7c536854-i9d8-302a-b55j-123bc92k471e",
         "is_favorite": false,
         "is_deleted": false,
-        "creation_time": "Fri, 04 Nov 2022 03:02:59 -0000"
-    },...etc }`  <br />
+        "creation_time": "Thu, 24 Nov 2022 20:41:06 -0000",
+        "update_time": "Thu, 24 Nov 2022 20:41:06 -0000",
+        "nonce": "p522asd57-e641-4957-8dbc-2675b31f376o"
+    },
+    { etc...}]`
+
  
 * **Error Response:**
   
