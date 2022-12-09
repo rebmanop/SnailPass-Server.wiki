@@ -328,9 +328,9 @@ All requests with required token authentication can return error messages like:
     **Content:** `{ message": "No records in the database" }`
     
     
-**Get all users**
+**Get current user**
 --
- Returns json with all users stored in database (authentication token and admin rights required)
+ Returns json with current user (authentication token required)
 
 * **URL**
 
