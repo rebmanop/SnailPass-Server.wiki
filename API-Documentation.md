@@ -359,4 +359,4 @@ All requests with required token authentication can return error messages like:
 * **Error Response:**
   
   * **Code:** 404 NOT FOUND <br />
-    **Content:** `{ message": "No users in the database" }`
+    **Content:** `{ message": "Current user wasn't found in the database" }`
