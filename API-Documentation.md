@@ -242,7 +242,7 @@ All requests with required token authentication can return error messages like:
 
 **Delete record**
 --
- Deletes record based on record id (authentication token required)
+ Deletes record based (authentication token required)
 
 * **URL**
 
@@ -258,11 +258,11 @@ All requests with required token authentication can return error messages like:
  
    `"x-access-token": "[string]"` - token recieved after login procedure
   
-* **URL Params**
+* **Data Params**
 
   **Required:**
  
-   `id=[string]`
+  `"id": "[string]"`
 
 * **Success Response:**
 
@@ -276,8 +276,8 @@ All requests with required token authentication can return error messages like:
     
   OR
   
-  * **Code:** 400 BAD REQUEST <br />
-    **Content:** `{ "message": "Record id not found in the url params" }`
+   * **Code:** 400 BAD REQUEST <br />
+    **Content:** `{ "message": { "id": "Record id is missing" }}` <br />
     
   OR
   
