@@ -352,7 +352,6 @@ All requests with required token authentication can return error messages like:
     **Content:** `{     {
         "id": "2d536854-e9d8-471e-b55f-230bc92bfc19",
         "email": "rebmanop@email.com",
-        "master_password_hash": "ef78adbfaa17db00ff9125f0fa3476601489a1630d17c4d37d712d694a79d7dd3c60731ffe32251ff56d5c30747f1069c1fc26f52884c349986cb5eef7de7503",
         "is_admin": true
     },...etc }`  <br />
  
