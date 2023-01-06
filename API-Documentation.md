@@ -36,7 +36,7 @@ All requests with required token authentication can return error messages like:
 
   **Required:**
  
-   `"id": "[string]"` `"email": "[string]"` `"master_password_hash": "[string]"` `"nonce": "[string]"`
+   `"id": "[string]"` `"email": "[string]"` `"master_password_hash": "[string]"`
 
    **Optional:**
  
