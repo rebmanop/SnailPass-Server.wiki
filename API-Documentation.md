@@ -188,7 +188,7 @@ All requests with required token authentication can return error messages like:
   OR
 
   * **Code:** 409 CONFLICT <br />
-    **Content:** `{  "message": "Record with name 'Google' already exist" }` <br />
+    **Content:** `{"message": "Record with name 'Google' already exist in current user's vault"}` <br />
     
 **Edit record**
 --
