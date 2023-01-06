@@ -325,7 +325,7 @@ All requests with required token authentication can return error messages like:
 * **Error Response:**
   
   * **Code:** 404 NOT FOUND <br />
-    **Content:** `{ message": "No records in the database" }`
+    **Content:** `{"message": "User 'user@email.com' has no records"}`
     
     
 **Get current user**
