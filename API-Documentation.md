@@ -1,24 +1,32 @@
 
 All requests with required token authentication can return error messages like:
   * **Code:** 400 BAD REQUEST <br />
-    **Content:** `{ "message": "Token is missing" }`
+    **Content:** `"message": {
+        "error": "Missing Request Header. Token is missing in x-access-token header"
+    }`
     
     OR
    
   * **Code:** 401 UNAUTHORIZED <br />
-     **Content:** `{ "message": "Token is invalid" }`
+     **Content:** `"message": {
+        "error": "Authentication Error. Token is invalid"
+    }`
     
     OR
   
   * **Code:** 401 UNAUTHORIZED <br />
-     **Content:** `{'message': 'Token already expired'}`
+         **Content:** `"message": {
+        "error": "Authentication Error. Token already expired"
+    }`
 
-     
- All admin only requests can return error messages like:
- 
-   * **Code:** 403 FORBIDDEN <br />
-     **Content:** `{ "message": "Admin only function" }`
+ OR
+  
+  * **Code:** 404 NOT FOUND <br />
+         **Content:** `"message": {
+        "error": "Resource Not Found. Current user does not exist"
+    }`
 
+    
 
 **Add user**
 --
