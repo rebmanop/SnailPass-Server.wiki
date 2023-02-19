@@ -1,30 +1,30 @@
 
 All requests with required token authentication can return error messages like:
   * **Code:** 400 BAD REQUEST <br />
-    **Content:** `"message": {
+    **Content:** `{"message": {
         "error": "Missing Request Header. Token is missing in x-access-token header"
-    }`
+    }}`
     
     OR
    
   * **Code:** 401 UNAUTHORIZED <br />
-     **Content:** `"message": {
+     **Content:** `{"message": {
         "error": "Authentication Error. Token is invalid"
-    }`
+    }}`
     
     OR
   
   * **Code:** 401 UNAUTHORIZED <br />
-         **Content:** `"message": {
+         **Content:** `{"message": {
         "error": "Authentication Error. Token already expired"
-    }`
+    }}`
 
  OR
   
   * **Code:** 404 NOT FOUND <br />
-         **Content:** `"message": {
+         **Content:** `{"message": {
         "error": "Resource Not Found. Current user does not exist"
-    }`
+    }}`
 
     
 
@@ -53,64 +53,41 @@ All requests with required token authentication can return error messages like:
 * **Success Response:**
 
   * **Code:** 201 CREATED <br />
-    **Content:** `{ "message": "User 'user@email.com' created successfully" }`<br />
+    `{"message": {
+        "success": "User created successfully 5d536854-e9d8-471e-b55f-230bc92bfcfsm"
+    }}`
   
  
 * **Error Response:**
 
   * **Code:** 400 BAD REQUEST <br />
-    **Content:** `{ "message": { "email": "email is missing" }}` <br />
-    **Note:** instead of email can be any required data param
+        `{"message": {
+        "email": "This JSON body argument is missing at all or it's value is null"
+    }}`<br />
+    **Note:** instead of email can be any required data argument
 
   OR
-
-  * **Code:** 409 CONFLICT <br />
-    **Content:** `{ "message": "User with received id '2d536854-e9d8-471e-1111-230bc92bfc19' already exists }` <br />
-    
-  OR
-
-  * **Code:** 409 CONFLICT <br />
-    **Content:** `{ "message": "User with received email 'user@email.com' already exists }` <br />
-    
-    
-**Delete user**
---
- Deletes user based on id (authentication token and admin rights required)
-
-* **URL**
-
-  /users
-
-* **Method:**
-
-  `DELETE`
-  
-* **Headers**
-
-  **Required:**
- 
-   `"x-access-token": "[string]"` - token recieved after login procedure
-  
-* **URL Params**
-
-  **Required:**
- 
-   `id=[string]` - user with that id has to be an admin
-
-* **Success Response:**
-
-  * **Code:** 200 OK <br />
-    **Content:** `{ "message": "User 'user@email.com' deleted successfully" }`<br />
- 
-* **Error Response:**
-  
-  * **Code:** 404 NOT FOUND <br />
-    **Content:** `{ "message": "User with that id doesn't exist" }`
-    
-  OR
-  
   * **Code:** 400 BAD REQUEST <br />
-    **Content:** `{ "message": "User id not found in the url params" }`
+        `{
+    "message": {
+        "email": "This JSON body argument is an empty string"}}`<br />
+**Note:** instead of email can be any required data argument
+    
+  OR
+
+  * **Code:** 409 CONFLICT <br />
+    **Content:** `{
+    "message": {"error": "Resource Already Exists. User with id 5d536854-e9d8-471e-b55f-230bc92bfcfsm already exists"}}` <br />
+OR
+
+  * **Code:** 409 CONFLICT <br />
+    **Content:** `{
+    "message": {
+        "error": "Resource Already Exists. User with this email already exists"
+    }
+}` <br />
+    
+    
     
 **Login**
 --
@@ -138,19 +115,22 @@ All requests with required token authentication can return error messages like:
  
 * **Error Response:**
 
-  * **Code:** 400 BAD REQUEST <br />
-    **Content:** `{ "message": "Authorization info missing or it's incomplete" }` <br />
+  * **Code:** 401UNAUTHORIZED <br />
+    **Content:** `{
+    "message": {
+        "error": "Authentication Error. Authentication info missing or it's incomplete"
+    }
+}` <br />
     
   OR
   
   * **Code:** 401 UNAUTHORIZED <br />
-    **Content:** `{  "message": "User with recieved email 'user@email.com' doesn't exist" }`
-    
-  OR
-  
-  * **Code:** 401 UNAUTHORIZED <br />
-    **Content:** `{ "message": "Incorrect password" }`
-    
+    **Content:** `{
+    "message": {
+        "error": "Authentication Error. Incorrect credentials"
+    }
+}`
+        
     
 **Add record**
 --
@@ -174,29 +154,48 @@ All requests with required token authentication can return error messages like:
 
   **Required:**
  
-   `"id": "[string]"` `"name": "[string]"` `"login": "[string]"` `"encrypted_password": "[string]"`
+   `"id": "[string]"` `"name": "[string]"` `"login": "[string]"` `"password": "[string]"` `"is_favorite": "[bool]"` `"is_deleted": "[bool]"`
 
 * **Success Response:**
 
   * **Code:** 201 CREATED <br />
-    **Content:** `{ "message": "Record 'Google' created successfully (user = 'user@email.com')" }`<br />
+    **Content:** `{
+    "message": {
+        "success": "Record 35221759-ecxd-4957-8dbx-9135b31f37g1vbq created"
+    }
+}`<br />
   
  
 * **Error Response:**
 
   * **Code:** 400 BAD REQUEST <br />
-    **Content:** `{ "message": { "name": "Record name is missing" }}` <br />
+    **Content:** `{
+    "message": {
+        "name": "This JSON body argument is missing at all or it's value is null"
+    }
+}` <br />
     **Note:** instead of name can be any required data param
 
   OR
+* **Code:** 400 BAD REQUEST <br />
+    **Content:** `{
+    "message": {
+        "login": "This JSON body argument is in wrong format. Correct format is IV:Data",
+        "name": "This JSON body argument is an empty string"
+    }
+}` <br />
+    **Note:** instead of name and login can be any required data param
 
-  * **Code:** 409 CONFLICT <br />
-    **Content:** `{ "message": "Record with id '2d536854-3333-471e-2222-230bc92bfc19' already exist" }` <br />
-    
   OR
 
+
   * **Code:** 409 CONFLICT <br />
-    **Content:** `{"message": "Record with name 'Google' already exist in current user's vault"}` <br />
+    **Content:** `{
+    "message": {
+        "error": "Resource Already Exists. Record with id 35221759-ecxd-4957-8dbx-9135b31f37g1vbq already exists"
+    }
+}` <br />
+    
     
 **Edit record**
 --
