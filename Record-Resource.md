@@ -1,4 +1,4 @@
-# Resource Description
+## Resource Description
 The Record endpoint enables users to manage their records. Users can perform the following operations:
 
 POST - create new records
