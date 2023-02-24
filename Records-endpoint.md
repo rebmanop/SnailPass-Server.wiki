@@ -20,14 +20,14 @@ The API accepts and returns JSON. The request and response for each operation is
 <code>POST /records<br>
 
 #### Request (JSON Body)
-Parameter | Type | Required | Nullable | Description
--- | -- | -- | -- | --
-id | string | Yes | No | The ID of the new record
-name | string | Yes | No | The name associated with the new record
-login | string | Yes | No | The login for the new record
-password | string | Yes | No | The password for the new record
-is_favorite | boolean | Yes | No | Whether or not the new record is a favorite
-is_deleted | boolean | Yes | No | Whether or not the new record has been deleted
+Parameter | Type | Required | Nullable | Encrypted | Description
+-- | -- | -- | -- | -- | --
+id | string | Yes | No | No | The ID of the new record
+name | string | Yes | No | Yes | The name associated with the new record
+login | string | Yes | No | Yes | The login for the new record
+password | string | Yes | No | Yes | The password for the new record
+is_favorite | boolean | Yes | No | No | Whether or not the new record is a favorite
+is_deleted | boolean | Yes | No | No | Whether or not the new record has been deleted
 
 #### Response 
 HTTP Status Code | Response Body
@@ -42,14 +42,14 @@ HTTP Status Code | Response Body
 <code>PUT /records<br>
 
 #### Request (JSON Body)
-Parameter | Type | Required | Nullable | Description
--- | -- | -- | -- | --
-id | string | Yes | No | The ID of the existing record
-name | string | Yes | No | The name associated with the existing record
-login | string | Yes | No | The login for the existing record
-password | string | Yes | No | The password for the existing record
-is_favorite | boolean | Yes | No | Whether or not the existing record is a favorite
-is_deleted | boolean | Yes | No | Whether or not the existing record has been deleted
+Parameter | Type | Required | Nullable | Encrypted | Description
+-- | -- | -- | -- | -- | --
+id | string | Yes | No | No | The ID of the existing record
+name | string | Yes | No | Yes | The name associated with the existing record
+login | string | Yes | No | Yes | The login for the existing record
+password | string | Yes | No | Yes | The password for the existing record
+is_favorite | boolean | Yes | No | No | Whether or not the existing record is a favorite
+is_deleted | boolean | Yes | No | No | Whether or not the existing record has been deleted
 
 #### Response 
 HTTP Status Code | Response Body
@@ -65,9 +65,9 @@ HTTP Status Code | Response Body
 <code>DELETE /records?id=example_id<br>
 
 #### Request (Query Parameters)
-Field | Type | Required | Description
--- | -- | -- | --
-id | string | Yes | The unique identifier for the record
+Field | Type | Required | Encrypted | Description
+-- | -- | -- | -- | --
+id | string | Yes | No | The unique identifier for the record
 
 #### Response 
 HTTP Status Code | Response Body
