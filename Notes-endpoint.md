@@ -16,7 +16,7 @@ This endpoint requires authentication, token recieved after login procedure incl
 The API accepts and returns JSON. The request and response for each operation is described below.
 
 ## Create a new note
-<code>POST /api/notes<br>
+<code>POST /notes<br>
 
 #### Request (JSON Body)
 Parameter | Type | Required | Nullable | Description
@@ -37,7 +37,7 @@ HTTP Status Code | Response Body
 
 
 ## Edit an existing note
-<code>PUT /api/notes<br>
+<code>PUT /notes<br>
 
 #### Request (JSON Body)
 Parameter | Type | Required | Nullable | Description
@@ -59,7 +59,7 @@ HTTP Status Code | Response Body
 
 
 ## Delete a note
-<code>DELETE /api/notes?id=example_id<br>
+<code>DELETE /notes?id=example_id<br>
 
 #### Request (Query Parameters)
 Field | Type | Required | Description
@@ -75,7 +75,7 @@ HTTP Status Code | Response Body
 403  | <code>{ "message": { "error": "Access Denied. Note <note_id> doesn't belong to the current user <user_id>" } }
 
 ## Get all notes for the current user
-<code>GET /api/notes<br>
+<code>GET /notes<br>
 
 #### Request 
 *No JSON or query parameters*
