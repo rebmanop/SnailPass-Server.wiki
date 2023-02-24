@@ -7,7 +7,7 @@ HTTP Method  | Description
 POST  | Create a new additional field
 PUT  | Edit an existing additional field
 DELETE  | Delete an additional field
-GET  | Get all additional fields for the current user
+GET  | Get all additional fields for the specific record
 
 ### Authentication
 This endpoint requires authentication, token recieved after login procedure included in `x-access-token` header.
@@ -58,7 +58,7 @@ HTTP Status Code | Response Body
 400  | <code>{"message": { "login": "This JSON body argument is in wrong format. Correct format is IV:Data", "name": "This JSON body argument is an empty string"} }
 
 
-## Delete a additional field
+## Delete an additional field
 <code>DELETE /additional_fields?id=example_id<br>
 
 #### Request (Query Parameters)
@@ -69,44 +69,39 @@ id | string | Yes | The unique identifier for the additional field
 #### Response 
 HTTP Status Code | Response Body
 -- | --
-200  | <code>{<br> "message": { "success":  "Record <record_id> deleted successfully" } }
-400  | <code>{ "message": { "error": "Missing Parameter. Record id is missing in URI arguments" } }
-404  | <code>{ "message": { "error": "Resource Not Found. Record with id <record_id> doesn't exist" } }
-403  | <code>{ "message": { "error": "Access Denied. Record <record_id> doesn't belong to the current user <user_id>" } }
+200  | <code>{<br> "message": { "success":  "Additional field <additional_field_id> deleted successfully" } }
+400  | <code>{ "message": { "error": "Missing Parameter. Additional field id is missing in URI arguments" } }
+404  | <code>{ "message": { "error": "Resource Not Found. Additional field with id <additional_field_id> doesn't exist" } }
+403  | <code>{ "message": { "error": "Access Denied. Additional field <additional_field_id> doesn't belong to the current user <user_id>" } }
 
-## Get all the record's additional fields
-<code>GET /additional_fields<br>
+## Get all additional fields for the specific record
+<code>GET additional_fields?id=example_record_id<br>
 
-#### Request 
-*No JSON or query parameters*
+#### Request (Query Parameters)
+Field | Type | Required | Description
+-- | -- | -- | --
+id | string | Yes | The unique identifier for the record of an additional field
 
 #### Successful response 
 <code>[
     {
         &emsp;"id": "example_id",
         &emsp;"name": "example_name",
-        &emsp;"login": "example_login",
-        &emsp;"password": "example_password",
-        &emsp;"is_favorite": true,
-        &emsp;"is_deleted": false,
-        &emsp;"creation_time": "2022-02-23T10:20:30Z",
-        &emsp;"update_time": "2022-02-23T10:20:30Z",
-        &emsp;"user_id": "example_user_id"
+        &emsp;"value": "example_value",
+        &emsp;"record_id": "example_record_id"
     },
     {
         &emsp;"id": "example_id_2",
         &emsp;"name": "example_name_2",
-        &emsp;"login": "example_login_2",
-        &emsp;"password": "example_password_2",
-        &emsp;"is_favorite": false,
-        &emsp;"is_deleted": true,
-        &emsp;"creation_time": "2022-02-23T10:20:30Z",
-        &emsp;"update_time": "2022-02-23T10:20:30Z",
-        &emsp;"user_id": "example_user_id"
+        &emsp;"value": "example_value_2",
+        &emsp;"record_id": "example_record_id"
     }
 ]</code>
 
 #### Error response 
 HTTP Status Code | Response Body
 -- | --
-404  | <code>{ "message": { "error": "Resource Not Found. Current user <user_id> has no additional fields" } }
+400  | <code>{ "message": { "error": "Missing Parameter. Record id is missing in URI arguments" } }
+404  | <code>{ "message": { "error": "Resource Not Found. Record with id <record_id> doesn't exist" } }
+403  | <code>{ "message": { "error": "Access Denied. Record <record_id> doesn't belong to the current user <user_id>" } }
+404  | <code>{ "message": { "error": "Resource Not Found. Current user's <user_id> record <record_id> has no additional fields" } }
