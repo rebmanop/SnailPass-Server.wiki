@@ -7,7 +7,7 @@ HTTP Method  | Description
 POST  | Create a new note
 PUT  | Edit an existing note
 DELETE  | Delete a note
-GET  | Get all note for the current user
+GET  | Get all notes for the current user
 
 ### Authentication
 This endpoint requires authentication, token recieved after login procedure included in `x-access-token` header.
@@ -30,53 +30,52 @@ is_deleted | boolean | Yes | No | Whether or not the new note has been deleted
 #### Response 
 HTTP Status Code | Response Body
 -- | --
-201  | <code>{<br> "message": { "success":  "Record <record_id> created" } }
-409  | <code>{ "message": { "error": "Resource Already Exists. Record with id <record_id> already exists" } }
+201  | <code>{<br> "message": { "success":  "Note <note_id> created" } }
+409  | <code>{ "message": { "error": "Resource Already Exists. Note with id <note_id> already exists" } }
 400  | <code>{ "message": { "name": "This JSON body argument is missing at all or it's value is null" } }
-400  | <code>{"message": { "login": "This JSON body argument is in wrong format. Correct format is IV:Data", "name": "This JSON body argument is an empty string"} }
+400  | <code>{"message": { "content": "This JSON body argument is in wrong format. Correct format is IV:Data", "name": "This JSON body argument is an empty string"} }
 
 
-## Edit an existing record
-<code>PUT /api/records<br>
+## Edit an existing note
+<code>PUT /api/notes<br>
 
 #### Request (JSON Body)
 Parameter | Type | Required | Nullable | Description
 -- | -- | -- | -- | --
-id | string | Yes | No | The ID of the existing record
-name | string | Yes | No | The name associated with the existing record
-login | string | Yes | No | The login for the existing record
-password | string | Yes | No | The password for the existing record
-is_favorite | boolean | Yes | No | Whether or not the existing record is a favorite
-is_deleted | boolean | Yes | No | Whether or not the existing record has been deleted
+id | string | Yes | No | The ID of the existing note
+name | string | Yes | No | The name associated with the existing note
+content | string | Yes | No | The content of the existing  note
+is_favorite | boolean | Yes | No | Whether or not the existing note is a favorite
+is_deleted | boolean | Yes | No | Whether or not the existing note has been deleted
 
 #### Response 
 HTTP Status Code | Response Body
 -- | --
-200  | <code>{<br> "message": { "success":  "Record <record_id> changed successfully" } }
-404  | <code>{ "message": { "error": "Resource Not Found. Record with id <record_id> doesn't exist" } }
-403  | <code>{ "message": { "error": "Access Denied. Record <record_id> doesn't belong to the current user <user_id>" } }
+200  | <code>{<br> "message": { "success":  "Note <note_id> changed successfully" } }
+404  | <code>{ "message": { "error": "Resource Not Found. Note with id <note_id> doesn't exist" } }
+403  | <code>{ "message": { "error": "Access Denied. Note <note_id> doesn't belong to the current user <user_id>" } }
 400  | <code>{ "message": { "name": "This JSON body argument is missing at all or it's value is null" } }
-400  | <code>{"message": { "login": "This JSON body argument is in wrong format. Correct format is IV:Data", "name": "This JSON body argument is an empty string"} }
+400  | <code>{"message": { "content": "This JSON body argument is in wrong format. Correct format is IV:Data", "name": "This JSON body argument is an empty string"} }
 
 
-## Delete a record
-<code>DELETE /api/record?id=example_id<br>
+## Delete a note
+<code>DELETE /api/notes?id=example_id<br>
 
 #### Request (Query Parameters)
 Field | Type | Required | Description
 -- | -- | -- | --
-id | string | Yes | The unique identifier for the record
+id | string | Yes | The unique identifier for the note
 
 #### Response 
 HTTP Status Code | Response Body
 -- | --
-200  | <code>{<br> "message": { "success":  "Record <record_id> deleted successfully" } }
-400  | <code>{ "message": { "error": "Missing Parameter. Record id is missing in URI arguments" } }
-404  | <code>{ "message": { "error": "Resource Not Found. Record with id <record_id> doesn't exist" } }
-403  | <code>{ "message": { "error": "Access Denied. Record <record_id> doesn't belong to the current user <user_id>" } }
+200  | <code>{<br> "message": { "success":  "Note <note_id> deleted successfully" } }
+400  | <code>{ "message": { "error": "Missing Parameter. Note id is missing in URI arguments" } }
+404  | <code>{ "message": { "error": "Resource Not Found. Note with id <note_id> doesn't exist" } }
+403  | <code>{ "message": { "error": "Access Denied. Note <note_id> doesn't belong to the current user <user_id>" } }
 
-## Get all records for the current user
-<code>GET /api/record<br>
+## Get all notes for the current user
+<code>GET /api/notes<br>
 
 #### Request 
 *No JSON or query parameters*
@@ -86,8 +85,7 @@ HTTP Status Code | Response Body
     {
         &emsp;"id": "example_id",
         &emsp;"name": "example_name",
-        &emsp;"login": "example_login",
-        &emsp;"password": "example_password",
+        &emsp;"content": "example_content",
         &emsp;"is_favorite": true,
         &emsp;"is_deleted": false,
         &emsp;"creation_time": "2022-02-23T10:20:30Z",
@@ -97,17 +95,16 @@ HTTP Status Code | Response Body
     {
         &emsp;"id": "example_id_2",
         &emsp;"name": "example_name_2",
-        &emsp;"login": "example_login_2",
-        &emsp;"password": "example_password_2",
-        &emsp;"is_favorite": false,
-        &emsp;"is_deleted": true,
+        &emsp;"content": "example_content_2",
+        &emsp;"is_favorite": true,
+        &emsp;"is_deleted": false,
         &emsp;"creation_time": "2022-02-23T10:20:30Z",
         &emsp;"update_time": "2022-02-23T10:20:30Z",
-        &emsp;"user_id": "example_user_id"
+        &emsp;"user_id": "example_user_id_2"
     }
 ]</code>
 
 #### Error response 
 HTTP Status Code | Response Body
 -- | --
-404  | <code>{ "message": { "error": "Resource Not Found. Current user <user_id> has no records" } }
+404  | <code>{ "message": { "error": "Resource Not Found. Current user <user_id> has no notes" } }
