@@ -1,6 +1,6 @@
 
 ## General info about the endpoint 
-The Record endpoint enables users to manage their records. Users can perform the following operations:
+The *Records* endpoint enables users to manage their records. Users can perform the following operations:
 
 
 HTTP Method  | Description
@@ -11,7 +11,7 @@ DELETE  | Delete a record
 GET  | Get all records for the current user
 
 ### Authentication
-This endpoint requires authentication, token recieved after login procedure included in ```x-access-token` header.
+This endpoint requires authentication, token recieved after login procedure included in `x-access-token` header.
 
 ### Request/Response
 The API accepts and returns JSON. The request and response for each operation is described below.
