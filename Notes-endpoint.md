@@ -19,13 +19,13 @@ The API accepts and returns JSON. The request and response for each operation is
 <code>POST /notes<br>
 
 #### Request (JSON Body)
-Parameter | Type | Required | Nullable | Description
--- | -- | -- | -- | --
-id | string | Yes | No | The ID of the new note
-name | string | Yes | No | The name associated with the new note
-content | string | Yes | No | The content of the new note
-is_favorite | boolean | Yes | No | Whether or not the new note is a favorite
-is_deleted | boolean | Yes | No | Whether or not the new note has been deleted
+Parameter | Type | Required | Nullable | Encrypted | Description
+-- | -- | -- | -- | -- | --
+id | string | Yes | No | No | The ID of the new note
+name | string | Yes | No | Yes | The name associated with the new note
+content | string | Yes | No | Yes | The content of the new note
+is_favorite | boolean | Yes | No | No | Whether or not the new note is a favorite
+is_deleted | boolean | Yes | No | No | Whether or not the new note has been deleted
 
 #### Response 
 HTTP Status Code | Response Body
@@ -40,13 +40,13 @@ HTTP Status Code | Response Body
 <code>PUT /notes<br>
 
 #### Request (JSON Body)
-Parameter | Type | Required | Nullable | Description
--- | -- | -- | -- | --
-id | string | Yes | No | The ID of the existing note
-name | string | Yes | No | The name associated with the existing note
-content | string | Yes | No | The content of the existing  note
-is_favorite | boolean | Yes | No | Whether or not the existing note is a favorite
-is_deleted | boolean | Yes | No | Whether or not the existing note has been deleted
+Parameter | Type | Required | Nullable | Encrypted | Description
+-- | -- | -- | -- | -- | --
+id | string | Yes | No | No | The ID of the existing note
+name | string | Yes | No | Yes | The name associated with the existing note
+content | string | Yes | No | Yes | The content of the existing  note
+is_favorite | boolean | Yes | No | No | Whether or not the existing note is a favorite
+is_deleted | boolean | Yes | No | No | Whether or not the existing note has been deleted
 
 #### Response 
 HTTP Status Code | Response Body
@@ -62,9 +62,9 @@ HTTP Status Code | Response Body
 <code>DELETE /notes?id=example_id<br>
 
 #### Request (Query Parameters)
-Field | Type | Required | Description
--- | -- | -- | --
-id | string | Yes | The unique identifier for the note
+Field | Type | Required | Encrypted | Description
+-- | -- | -- | -- | --
+id | string | Yes | No | The unique identifier for the note
 
 #### Response 
 HTTP Status Code | Response Body
