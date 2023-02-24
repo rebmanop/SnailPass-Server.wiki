@@ -19,12 +19,12 @@ The API accepts and returns JSON. The request and response for each operation is
 <code>POST /additional_fields<br>
 
 #### Request (JSON Body)
-Parameter | Type | Required | Nullable | Description
--- | -- | -- | -- | --
-id | string | Yes | No | The ID of the new additional field
-name | string | Yes | No | The name associated with the new additional field
-value | string | Yes | No | The value (content) for the new additional field
-record_id | string | Yes | No | The record id associated with the new additional field
+Parameter | Type | Required | Nullable | Encrypted | Description
+-- | -- | -- | -- | -- | --
+id | string | Yes | No | No | The ID of the new additional field
+name | string | Yes | No | Yes | The name associated with the new additional field
+value | string | Yes | No | Yes | The value (content) for the new additional field
+record_id | string | Yes | No | No | The record id associated with the new additional field
 
 #### Response 
 HTTP Status Code | Response Body
@@ -41,12 +41,12 @@ HTTP Status Code | Response Body
 <code>PUT /additional_fields<br>
 
 #### Request (JSON Body)
-Parameter | Type | Required | Nullable | Description
--- | -- | -- | -- | --
-id | string | Yes | No | The ID of the existing additional field
-name | string | Yes | No | The name associated with the existing additional field
-value | string | Yes | No | The value (content) for the existing additional field
-record_id | string | Yes | No | The record id associated with the existing additional field
+Parameter | Type | Required | Nullable | Encrypted | Description
+-- | -- | -- | -- | -- | --
+id | string | Yes | No | No | The ID of the existing additional field
+name | string | Yes | No | Yes | The name associated with the existing additional field
+value | string | Yes | No | Yes | The value (content) for the existing additional field
+record_id | string | Yes | No | No | The record id associated with the existing additional field
 
 #### Response 
 HTTP Status Code | Response Body
@@ -62,9 +62,9 @@ HTTP Status Code | Response Body
 <code>DELETE /additional_fields?id=example_id<br>
 
 #### Request (Query Parameters)
-Field | Type | Required | Description
--- | -- | -- | --
-id | string | Yes | The unique identifier for the additional field
+Field | Type | Required | Encrypted | Description
+-- | -- | -- | -- | --
+id | string | Yes | No | The unique identifier for the additional field
 
 #### Response 
 HTTP Status Code | Response Body
@@ -78,9 +78,9 @@ HTTP Status Code | Response Body
 <code>GET additional_fields?id=example_record_id<br>
 
 #### Request (Query Parameters)
-Field | Type | Required | Description
--- | -- | -- | --
-id | string | Yes | The unique identifier for the record of an additional field
+Field | Type | Required | Encrypted | Description
+-- | -- | -- | -- | --
+id | string | Yes | No | The unique identifier for the record of an additional field
 
 #### Successful response 
 <code>[
