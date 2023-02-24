@@ -17,7 +17,7 @@ This endpoint requires authentication, token recieved after login procedure incl
 The API accepts and returns JSON. The request and response for each operation is described below.
 
 ## Create a new record
-<code>POST /api/records<br>
+<code>POST /records<br>
 
 #### Request (JSON Body)
 Parameter | Type | Required | Nullable | Description
@@ -39,7 +39,7 @@ HTTP Status Code | Response Body
 
 
 ## Edit an existing record
-<code>PUT /api/records<br>
+<code>PUT /records<br>
 
 #### Request (JSON Body)
 Parameter | Type | Required | Nullable | Description
@@ -62,7 +62,7 @@ HTTP Status Code | Response Body
 
 
 ## Delete a record
-<code>DELETE /api/record?id=example_id<br>
+<code>DELETE /records?id=example_id<br>
 
 #### Request (Query Parameters)
 Field | Type | Required | Description
@@ -78,7 +78,7 @@ HTTP Status Code | Response Body
 403  | <code>{ "message": { "error": "Access Denied. Record <record_id> doesn't belong to the current user <user_id>" } }
 
 ## Get all records for the current user
-<code>GET /api/record<br>
+<code>GET /records<br>
 
 #### Request 
 *No JSON or query parameters*
