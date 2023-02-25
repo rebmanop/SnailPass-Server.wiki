@@ -5,7 +5,7 @@
 </p>
 
 ## Response Types 
-The server can only response with a success message and success status code or with an error message and error status code. 
+The server can only reply with a success message and success status code or with an error message and error status code. 
 There are only 3 possible error response structures, all of them described in `core.py` file by custom error handlers:
 #### Validation or parsing error response structure
 <code>{
@@ -15,14 +15,14 @@ There are only 3 possible error response structures, all of them described in `c
     &emsp;&emsp;}
 }</code>
 
-#### Ordinary error
+#### Ordinary error response structure
 <code>{
     &emsp;&emsp;"message": {
        &emsp;&emsp;&emsp;&emsp;"error": "Error type. Error message"
     &emsp;&emsp;}
 }</code>
 
-#### Unknown error
+#### Unknown error response structure
 <code>{
     &emsp;&emsp;"message": {
        &emsp;&emsp;&emsp;&emsp;"error": "Unknown Error. Sorry, that error is on us, please contact support if this wasn't an accident"
@@ -46,4 +46,11 @@ HTTP Status Code | Response Body
 401  | <code>{ "message": { "error": "Authentication Error. Token already expired" }}
 404  | <code>{ "message": { "error": "Resource Already Exists. Current user does not exist" }}
 401  | <code>{ "message": { "error": "Authentication Error. Token is invalid" }}
+
+## Endpoint documentation
+- [Login endpoint](https://github.com/rebmanop/SnailPass-Server/wiki/Login-endpoint)
+- [Users endpoint](https://github.com/rebmanop/SnailPass-Server/wiki/Users-endpoint)
+- [Records endpoint](https://github.com/rebmanop/SnailPass-Server/wiki/Records-endpoint)
+- [Notes endpoint](https://github.com/rebmanop/SnailPass-Server/wiki/Notes-endpoint)
+- [Additional Fields endpoint](https://github.com/rebmanop/SnailPass-Server/wiki/Additional-Fields-endpoint)
 
