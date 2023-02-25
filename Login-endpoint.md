@@ -12,7 +12,7 @@ This endpoint does not require any special headers.
 This endpoint does not require a request body.
 
 ## Authentication
-This endpoint requires basic authentication with the user's email as the username and hashed master password as the password.
+This endpoint requires **basic authentication** with the user's email as the username and hashed master password as the password.
 
 ## Response
 If authentication is successful, this endpoint returns a session token in the response body.
