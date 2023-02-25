@@ -42,8 +42,8 @@ Some API requests require token recieved after login procedure, the token should
 #### Token authentication error responses
 HTTP Status Code | Response Body
 -- | --
-400  | <code>{ "message": {"error": "Missing Request Header. Token is missing in x-access-token header" } }
-401  | <code>{ "message": { "error": "Authentication Error. Token already expired" } }
-404  | <code>{ "message": { "error": "Resource Already Exists. Current user does not exist" } }
-401  | <code>{ "message": { "error": "Authentication Error. Token is invalid" } }
+400  | <code>{ "message": {"error": "Missing Request Header. Token is missing in x-access-token header" }}
+401  | <code>{ "message": { "error": "Authentication Error. Token already expired" }}
+404  | <code>{ "message": { "error": "Resource Already Exists. Current user does not exist" }}
+401  | <code>{ "message": { "error": "Authentication Error. Token is invalid" }}
 
