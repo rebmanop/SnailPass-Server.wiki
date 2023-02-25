@@ -6,8 +6,8 @@
 
 ## Response Types 
 The server can only response with a success message and success status code or with an error message and error status code. 
-There are only 3 possible error response structures, which are all described in `core.py` file by custom error handlers.
-### Validation or parsing error response structure
+There are only 3 possible error response structures, all of them described in `core.py` file by custom error handlers:
+#### Validation or parsing error response structure
 <code>{
     &emsp;&emsp;"message": {
         &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;"field_name": "Validation or parsing error message",
@@ -15,7 +15,31 @@ There are only 3 possible error response structures, which are all described in 
     &emsp;&emsp;}
 }</code>
 
-All requests with required token authentication can return error messages like:
+#### Ordinary error
+<code>{
+    &emsp;&emsp;"message": {
+       &emsp;&emsp;&emsp;&emsp;"error": "Error type. Error message"
+    &emsp;&emsp;}
+}</code>
+
+#### Unknown error
+<code>{
+    &emsp;&emsp;"message": {
+       &emsp;&emsp;&emsp;&emsp;"error": "Unknown Error. Sorry, that error is on us, please contact support if this wasn't an accident"
+    &emsp;&emsp;}
+}</code><br><br>
+**P.S** Create an issue with a description of the circumstances under which the unknown error occurred to help us fix it.
+
+### Successful response structure
+<code>{
+    &emsp;&emsp;"message": {
+       &emsp;&emsp;&emsp;&emsp;"success": "Successful message"
+    &emsp;&emsp;}
+}</code><br>
+
+## Token authentication
+Some API requests require token recieved after login procedure included in `x-access-token` header.
+All the requests with required token authentication can return error messages like:
   * **Code:** 400 BAD REQUEST <br />
     **Content:** `{ "message": "Token is missing" }`
 
