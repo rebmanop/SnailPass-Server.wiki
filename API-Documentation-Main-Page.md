@@ -33,28 +33,17 @@ There are only 3 possible error response structures, all of them described in `c
 ### Successful response structure
 <code>{
     &emsp;&emsp;"message": {
-       &emsp;&emsp;&emsp;&emsp;"success": "Successful message"
+       &emsp;&emsp;&emsp;&emsp;"success": "Message"
     &emsp;&emsp;}
 }</code><br>
 
 ## Token authentication
-Some API requests require token recieved after login procedure included in `x-access-token` header.
-All the requests with required token authentication can return error messages like:
-  * **Code:** 400 BAD REQUEST <br />
-    **Content:** `{ "message": "Token is missing" }`
+Some API requests require token recieved after login procedure, the token should be included in `x-access-token` header.
+#### Token authentication error responses
+HTTP Status Code | Response Body
+-- | --
+400  | <code>{ "message": {"error": "Missing Request Header. Token is missing in x-access-token header" } }
+401  | <code>{ "message": { "error": "Authentication Error. Token already expired" } }
+404  | <code>{ "message": { "error": "Resource Already Exists. Current user does not exist" } }
+401  | <code>{ "message": { "error": "Authentication Error. Token is invalid" } }
 
-    OR
-
-  * **Code:** 401 UNAUTHORIZED <br />
-     **Content:** `{ "message": "Token is invalid" }`
-
-    OR
-
-  * **Code:** 401 UNAUTHORIZED <br />
-     **Content:** `{'message': 'Token already expired'}`
-
-
- All admin only requests can return error messages like:
-
-   * **Code:** 403 FORBIDDEN <br />
-     **Content:** `{ "message": "Admin only function" }`
