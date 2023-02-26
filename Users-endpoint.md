@@ -28,7 +28,7 @@ HTTP Status Code | Response Body
 409  | <code>{ "message": { "error": "Resource Already Exists. User with id <user_id> already exists" } }
 409  | <code>{ "message": { "error": "Resource Already Exists. User with this email already exists" } }
 400  | <code>{ "message": { "email": "This JSON body argument is missing at all or it's value is null" } }
-400  | <code>{"message": { "email": "This JSON body argument is an empty string"} }
+400  | <code>{ "message": { "email": "This JSON body argument is an empty string"} }
 
 ## Get current user
 <code>GET /users<br>
