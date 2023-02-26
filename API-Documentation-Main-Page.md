@@ -47,6 +47,10 @@ HTTP Status Code | Response Body
 404  | <code>{ "message": { "error": "Resource Already Exists. Current user does not exist" }}
 401  | <code>{ "message": { "error": "Authentication Error. Token is invalid" }}
 
+## Encrypted parameters
+Some request body parameters should be in encrypted form. You can check it in specific endpoint's request structure section, the parameter should be marked as "encrypted". So if parameter has the marker, you should provide it's value in this format:
+`IV:Data`.
+
 ## Endpoint documentation
 - [Login endpoint](https://github.com/rebmanop/SnailPass-Server/wiki/Login-endpoint)
 - [Users endpoint](https://github.com/rebmanop/SnailPass-Server/wiki/Users-endpoint)
