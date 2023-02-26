@@ -4,7 +4,7 @@
   </a>
 </p>
 
-## Response Types 
+## Response types 
 The server can only reply with a success message and success status code or with an error message and error status code. 
 There are only 3 possible error response structures, all of them described in `core.py` file by custom error handlers:
 #### Validation or parsing error response structure
