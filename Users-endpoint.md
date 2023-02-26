@@ -37,7 +37,7 @@ HTTP Status Code | Response Body
 This request requires authentication, token recieved after login procedure included in `x-access-token` header.
 
 #### Request 
-*No JSON or query parameters*
+This request body does not require a request body or query parameters.
 
 #### Response 
 <code>{
