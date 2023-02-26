@@ -48,7 +48,7 @@ HTTP Status Code | Response Body
 401  | <code>{ "message": { "error": "Authentication Error. Token is invalid" }}
 
 ## Encrypted parameters
-Some request body parameters should be in encrypted form. You can check it in specific endpoint's request structure section, the parameter should be marked as "encrypted". So if parameter has the marker, you should provide it's value in this format:
+Some request body parameters should be in encrypted form. You can check it in specific endpoint's request structure section, the parameter will be marked as "encrypted". So if parameter has the marker, you should provide it's value in the following format:
 `IV:Data`.
 
 ## Endpoint documentation
