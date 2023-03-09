@@ -1,8 +1,8 @@
 
 <p align="center">
-    <img src="https://user-images.githubusercontent.com/45130182/219900956-8ec8f945-b13d-42e3-97e1-d8b402cc93fb.png" alt="SnailPass logo" />
-  </a>
+  <img src="https://user-images.githubusercontent.com/45130182/223817450-925448be-83a0-4ca9-9a09-d92caeacf606.svg" width=50% height=50%>
 </p>
+
 
 ## Response types 
 The server can only reply with a success message and success status code or with an error message and error status code. 
