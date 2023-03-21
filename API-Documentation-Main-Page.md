@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/45130182/223817450-925448be-83a0-4ca9-9a09-d92caeacf606.svg" width=50% height=50%>
+  <img src="https://user-images.githubusercontent.com/45130182/226654866-e5ff2f75-ba2b-417b-b0a0-ac8181cbaf88.png" width=20% height=20%>
 </p>
 
 
