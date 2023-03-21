@@ -83,9 +83,6 @@ Some request body parameters should be in encrypted form. You can check it in sp
             <img src="https://user-images.githubusercontent.com/45130182/226409429-0ce4d51c-bd5b-4a06-b538-d89522429b5a.png" width="32" height="32" alt="SnailPass-Android-Clent" style="display: inline-block;">
           </a>
         </td>
-        
       </tr>
     </table>
-  </td>
-</tr>
 <!-- end social media -->
