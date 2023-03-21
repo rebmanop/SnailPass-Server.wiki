@@ -71,19 +71,22 @@ Some request body parameters should be in encrypted form. You can check it in sp
       <tr>
         <td>
           <a href="https://github.com/rebmanop/SnailPass-Server">
-            <img src="https://user-images.githubusercontent.com/45130182/226408938-9b19932d-43cd-47d8-a02e-b9ec179ee51f.png" width="32" height="32" alt="SnailPass-Server" style="display: inline-block; margin-right: 10px;">
+            <img src="https://user-images.githubusercontent.com/45130182/226609124-d5fad66e-995d-46b3-a6d2-7b08c95469c6.png" width="32" height="32" alt="SnailPass-Server" style="display: inline-block; margin-right: 10px;">
           </a>
         </td>
         <td>
           <a href="https://github.com/badlocale/SnailPass-Desktop-Client">
-            <img src="https://user-images.githubusercontent.com/45130182/226407058-1e1e7741-2140-4b6f-8f06-34bed6cccdeb.png" width="32" height="32" alt="SnailPass-Windows-Clent" style="display: inline-block; margin-right: 10px;">
+            <img src="https://user-images.githubusercontent.com/45130182/226609152-6bf97774-b7b2-4c76-9cb7-1ddb59bdc8cf.png" width="32" height="32" alt="SnailPass-Windows-Clent" style="display: inline-block; margin-right: 10px;">
           </a>
         </td>
         <td>
           <a href="https://github.com/IlyaYDen/SnailPass-Android-Client">
-            <img src="https://user-images.githubusercontent.com/45130182/226409429-0ce4d51c-bd5b-4a06-b538-d89522429b5a.png" width="32" height="32" alt="SnailPass-Android-Clent" style="display: inline-block;">
+            <img src="https://user-images.githubusercontent.com/45130182/226609185-2224bf00-981e-4b4b-aa3c-496a474433a8.png" width="32" height="32" alt="SnailPass-Android-Clent" style="display: inline-block;">
           </a>
         </td>
       </tr>
     </table>
 <!-- end social media -->
+![server-custom (1)](https://user-images.githubusercontent.com/45130182/226609124-d5fad66e-995d-46b3-a6d2-7b08c95469c6.png)
+![microsoft-windows-custom (1)](https://user-images.githubusercontent.com/45130182/226609152-6bf97774-b7b2-4c76-9cb7-1ddb59bdc8cf.png)
+![android-custom (1)](https://user-images.githubusercontent.com/45130182/226609185-2224bf00-981e-4b4b-aa3c-496a474433a8.png)
