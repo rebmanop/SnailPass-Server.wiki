@@ -86,11 +86,6 @@ Some request body parameters should be in encrypted form. You can check it in sp
         
       </tr>
     </table>
-    <!--[if (gte mso 9)|(IE)]>
-    </td>
-    </tr>
-    </table>
-    <![endif]-->
   </td>
 </tr>
 <!-- end social media -->
