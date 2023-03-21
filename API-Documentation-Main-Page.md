@@ -87,6 +87,3 @@ Some request body parameters should be in encrypted form. You can check it in sp
       </tr>
     </table>
 <!-- end social media -->
-![server-custom (1)](https://user-images.githubusercontent.com/45130182/226609124-d5fad66e-995d-46b3-a6d2-7b08c95469c6.png)
-![microsoft-windows-custom (1)](https://user-images.githubusercontent.com/45130182/226609152-6bf97774-b7b2-4c76-9cb7-1ddb59bdc8cf.png)
-![android-custom (1)](https://user-images.githubusercontent.com/45130182/226609185-2224bf00-981e-4b4b-aa3c-496a474433a8.png)
