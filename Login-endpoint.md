@@ -43,3 +43,4 @@ OR<br>
 This endpoint can return the following error codes:<br>
 
 `401`: Authentication error. The user's authentication info is missing or incomplete, or the credentials are incorrect.
+`403`: Access Denied.mail isn't confirmed. Resending email confirmation letter...
