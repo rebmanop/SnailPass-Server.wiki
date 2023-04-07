@@ -16,7 +16,7 @@ Execute following command in "flask" container terminal:<br>
 <code>flask --app manage:app db downgrade</code>
 <br>
 <br>
-### P.S If want to run this commands outside the container then use:<br>
+### P.S If want to run this commands outside of the container then use:<br>
 For production configuration:<br>
 <code>docker-compose -f docker-compose-prod.yml exec {container_name} {command} </code>
 
