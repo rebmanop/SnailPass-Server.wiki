@@ -57,6 +57,9 @@ Some request body parameters should be in encrypted form. You can check it in sp
 - [Notes endpoint](https://github.com/rebmanop/SnailPass-Server/wiki/Notes-endpoint)
 - [Additional Fields endpoint](https://github.com/rebmanop/SnailPass-Server/wiki/Additional-Fields-endpoint)
 
+## Database
+- [Manage database](https://github.com/rebmanop/SnailPass-Server/wiki/Manage-database)
+
 ## SnailPass repositories
 <!-- start social media -->
 <tr>
