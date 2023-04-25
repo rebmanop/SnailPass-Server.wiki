@@ -94,7 +94,8 @@ HTTP Status Code | Response Body
         &emsp;"is_deleted": false,
         &emsp;"creation_time": "2022-02-23T10:20:30Z",
         &emsp;"update_time": "2022-02-23T10:20:30Z",
-        &emsp;"user_id": "example_user_id"
+        &emsp;"user_id": "example_user_id", 
+        &emsp;"additional_fields": []
     },
     {
         &emsp;"id": "example_id_2",
@@ -105,7 +106,15 @@ HTTP Status Code | Response Body
         &emsp;"is_deleted": true,
         &emsp;"creation_time": "2022-02-23T10:20:30Z",
         &emsp;"update_time": "2022-02-23T10:20:30Z",
-        &emsp;"user_id": "example_user_id"
+        &emsp;"user_id": "example_user_id",
+        &emsp;"additional_fields": [
+              &emsp;&emsp;{
+                 &emsp; &emsp; &emsp;"id": "example_id",
+                 &emsp; &emsp; &emsp;"name": "example_name",
+                 &emsp; &emsp; &emsp;"value": "example_value",
+                 &emsp; &emsp; &emsp;"record_id": "example_id_2"
+              &emsp;&emsp;}
+         &emsp;]
     }
 ]</code>
 
