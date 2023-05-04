@@ -48,7 +48,7 @@ HTTP Status Code | Response Body
 
 ## Encrypted parameters
 Some request body parameters should be in encrypted form. You can check it in specific endpoint's request structure section, the parameter will be marked as "encrypted". So if parameter has the marker, you should provide it's value in the following format:
-`IV:Data`.
+`Data:IV`.
 
 ## Endpoint documentation
 - [Login endpoint](https://github.com/rebmanop/SnailPass-Server/wiki/Login-endpoint)
